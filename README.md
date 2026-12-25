@@ -24,4 +24,4 @@
 3. **Тестирование API**
 4. **Базы данных**
 5. **[Кейсы и технические расследования](./05-cases-and-research)**
-* [Локализация фоновой сетевой активности по логам браузера](./05-cases-and-research/browser-network-log-analysis.md)
+   * [Локализация фоновой сетевой активности по логам браузера](./05-cases-and-research/browser-network-log-analysis.md)
